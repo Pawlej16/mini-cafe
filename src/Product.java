@@ -1,23 +1,28 @@
 public class Product {
     private String productName;
     private double productPrice;
-    private int code;
+    private String code;
     private String category;
+    private static int productCount;
 
-    public Product(String productName, double productPrice, int code, String category) {
+    public Product(String code, String productName, double productPrice, String category) {
         this.productName = productName;
         this.productPrice = productPrice;
         this.code = code;
         this.category = category;
+        productCount++;
     }
 
-    public void printInfo() {
-        System.out.println(
-                "Product name: " + productName +
-                        ", price: " + productPrice + " PLN" +
-                        ", category: " + category +
-                        ", code: " + code
-        );
+    public static int getProductCount(){
+        return productCount;
+    }
+
+    public String toString() {
+        return "\nProduct name: " + productName +
+                "\nPrice: " + productPrice + " PLN" +
+                "\nCategory: " + category +
+                "\nCode: " + code +
+                "\n-----------------";
     }
 
     public double getPrice () {

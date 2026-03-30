@@ -75,7 +75,7 @@ public class Customer {
 
     public String getFullData() {
         return "Name: " + firstName + " " + lastName + "." +
-                "Customer ID: " + customerId + "." +
-                "Email: " + email + ".";
+                " Customer ID: " + customerId + "." +
+                " Email: " + email + ".";
     }
 }
