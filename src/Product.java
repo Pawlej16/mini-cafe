@@ -19,4 +19,8 @@ public class Product {
                         ", code: " + code
         );
     }
+
+    public double getPrice () {
+        return productPrice;
+    }
 }

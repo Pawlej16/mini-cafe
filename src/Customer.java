@@ -72,4 +72,10 @@ public class Customer {
         }
         this.email = email;
     }
+
+    public String getFullData() {
+        return "Name: " + firstName + " " + lastName + "." +
+                "Customer ID: " + customerId + "." +
+                "Email: " + email + ".";
+    }
 }
